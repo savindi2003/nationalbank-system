@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+    <persistence-unit name="AppPU" transaction-type="JTA">
+        <jta-data-source>national_bank</jta-data-source>
+        <class>lk.jiat.app.core.model.User</class>
+        <class>lk.jiat.app.core.model.Product</class>
+        <class>lk.jiat.app.core.model.Account</class>
+        <class>lk.jiat.app.core.model.AccountOwner</class>
+        <class>lk.jiat.app.core.model.Transaction</class>
+        <class>lk.jiat.app.core.model.ScheduledTransaction</class>
+        <class>lk.jiat.app.core.model.InterestRate</class>
+        <class>lk.jiat.app.core.model.LoginAudit</class>
+        <class>lk.jiat.app.core.model.UserActionAudit</class>
+        <class>lk.jiat.app.core.model.AccountAudit</class>
+        <class>lk.jiat.app.core.model.TransactionAudit</class>
+        <shared-cache-mode>NONE</shared-cache-mode>
+        <properties>
+            <property name="jakarta.persistence.schema-generation.database.action" value="create"/>
+            <property name="jakarta.persistence.sharedCache.mode" value="NONE"/>
+            <property name="eclipselink.cache.shared.default" value="false"/>
+
+
+        </properties>
+    </persistence-unit>
+</persistence>
